@@ -6,9 +6,9 @@
 
 ### Built with curiosity, creativity, and an endless hunger to create.
 
-A project that will always remind me of where my journey began.
+Back when AI wasn't being used for coding the way it is today, I had nothing but ideas, curiosity, and the determination to turn them into reality.
 
-A big thanks to that creative, crazy version of me who never stopped learning, experimenting, and building, even when things seemed impossible.
+A big thanks to that creative, crazy version of me who kept experimenting, learning, breaking things, and building something of his own.
 
 ### Still learning. Still building.
 
